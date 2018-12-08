@@ -10,13 +10,18 @@
 ## 4. Once in your level of choice:
 * You are in the game and you will be given various letters.
 ## 5. Playing a word:
-* For example, with the letters **amt**, you will be given 4 chances to find the following words:
+* For example, with the letters **amt**, you can find following words:
 * * mat
 * * at
 * * a
 * * am
 ## 6. The number of plays:
 * You will be given the number of plays to find all the words as there are words associated with those letters. 
+* For example, with the letters **amt**, you will be given 4 chances to find the following words:
+* * mat
+* * at
+* * a
+* * am
 ## 7. Getting points:
 * _Easy Level_: For every word you guess right, you earn 5 points.
 * _Medium Level_: For every word you get right, you earn 10 points.
