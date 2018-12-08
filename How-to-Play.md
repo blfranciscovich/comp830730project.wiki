@@ -27,7 +27,7 @@
 * _Medium Level_: For every word you get right, you earn 10 points.
 * _Hard Level_: For every word you guess right, you earn 20 points.
 ## 8. Losing points:
-* For every guess you get wrong, you loose 1 point.
+* For every guess you get wrong, you lose 1 point.
 ## 9. After the game: 
 * You will be able to see the scoreboard with the players that have the most points on the letters you just played.
 * You can then either play the same level, another level, or leave the game.
